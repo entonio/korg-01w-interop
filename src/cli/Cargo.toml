@@ -1,0 +1,14 @@
+[package]
+name = "korg-01w-cli"
+version = "0.1.0"
+description = "Command-line tools for Korg 01/W data"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "korg-01w"
+path = "src/main.rs"
+
+[dependencies]
+korg-01w-core = { path = "../core" }

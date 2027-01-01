@@ -1,0 +1,10 @@
+[package]
+name = "korg-01w-core"
+version = "0.1.0"
+description = "Format detection and interoperability primitives for Korg 01/W data"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
